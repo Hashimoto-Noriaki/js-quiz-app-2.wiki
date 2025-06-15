@@ -1,6 +1,7 @@
 ### document
 JavaScriptにおける 「```現在のHTMLドキュメント（Webページ）```」を表す```オブジェクト```です。
 つまり、```ブラウザで表示されている HTML全体への入り口```みたいなものです。
+***documentはwindowみたいに省略できない***
 
 ### textContent
 JavaScriptで ***HTML要素の中の「テキストだけ」を読み書きするプロパティ***
